@@ -1,17 +1,17 @@
-<div align="center">
-
 # MergeMind AI
 
-### **Code Together. Think Smarter.**
+### Code Together. Think Smarter.
 
-An AI-powered collaborative development, task analytics, and career engineering platform built for modern developer teams and hackathon builders.
+An AI-powered collaborative development, task analytics, and career engineering platform designed to help developers organize projects, track progress, analyze skills, and build personalized learning roadmaps.
+
+<div align="center">
 
 [![React](https://img.shields.io/badge/Frontend-React%20%2B%20Vite-61DAFB?style=for-the-badge&logo=react&logoColor=0F172A)](https://react.dev/)
-[![Flask](https://img.shields.io/badge/Backend-Python%20%2B%20Flask%203.1-6366F1?style=for-the-badge&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
+[![Flask](https://img.shields.io/badge/Backend-Python%20%2B%20Flask-6366F1?style=for-the-badge&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
 [![PostgreSQL](https://img.shields.io/badge/Database-Neon%20PostgreSQL-22D3EE?style=for-the-badge&logo=postgresql&logoColor=0F172A)](https://neon.tech/)
 [![Gemini AI](https://img.shields.io/badge/AI-Google%20Gemini-8B5CF6?style=for-the-badge&logo=googlegemini&logoColor=white)](https://ai.google.dev/)
 
-[Project Demo](#-project-demo) • [About](#-about-the-project) • [Key Features](#-key-features) • [Tech Stack](#-technology-stack) • [Architecture](#%EF%B8%8F-system-architecture) • [Run Locally](#-run-locally)
+**[Project Demo](#-project-demo) • [Features](#-key-features) • [Technology Stack](#-technology-stack) • [Architecture](#-system-architecture) • [Installation](#-run-locally)**
 
 </div>
 
@@ -19,102 +19,185 @@ An AI-powered collaborative development, task analytics, and career engineering 
 
 ## 🎥 Project Demo
 
-> **Hackathon Demonstration Video**  
-> Watch the full walkthrough of **MergeMind AI**—including the redesigned dark AI SaaS workspace, live task analytics, AI skill analysis, and instant Demo Roadmap Mode:
->
-> 🔗 **Demo Video:** [Watch MergeMind AI Demo Video]([PASTE_GOOGLE_DRIVE_VIDEO_LINK_HERE](https://drive.google.com/file/d/1fsrXtQ6Z9Qvp1SVPwnKxJ3d3dzLl0GQp/view?usp=drive_link))
->
+Watch the complete demonstration of MergeMind AI, including its dashboard, task analytics, AI skill analysis, personalized learning roadmaps, and interactive demo mode.
 
+<div align="center">
+
+[![Watch MergeMind AI Demo](https://img.shields.io/badge/▶%20Watch%20Project%20Demo-Google%20Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1fsrXtQ6Z9Qvp1SVPwnKxJ3d3dzLl0GQp/view?usp=drive_link)
+
+</div>
 
 ---
 
 ## 💡 About the Project
 
-**MergeMind AI** (*Code Together. Think Smarter.*) is an intelligent collaborative development platform built to help developers organize shared engineering work, manage tasks, monitor real-time project progress, and accelerate skill growth with AI-guided workflows.
+**MergeMind AI** is an intelligent platform designed to improve collaboration, project organization, and developer growth.
 
-Modern software development rarely happens in isolation. When multiple developers collaborate across features, sprints, and skill levels, teams need clear visibility into who is working on what, which tasks are pending or in progress, what technical gaps exist, and how fast milestones are actually moving. MergeMind AI brings **real-time task progress analytics**, **AI-powered skill & roadmap intelligence**, **portfolio proof-of-work**, and **role-based collaboration** into a single dark-mode SaaS workspace.
+In software development, teams often struggle with task coordination, progress tracking, individual contributions, and identifying the skills required to achieve their goals.
 
----
+MergeMind AI brings these workflows together in one platform through:
+
+- Project and task management.
+- Progress tracking and analytics.
+- AI-powered skill gap analysis.
+- Personalized learning roadmaps.
+- Developer portfolios.
+- Role-based workspaces for developers, recruiters, and administrators.
+
+The platform combines a React frontend, Flask backend, Neon PostgreSQL database, and Google Gemini AI to provide an integrated developer workspace.
 
 ## ❗ Problem Statement
 
-Collaborative software teams and student engineering groups frequently face five recurring challenges:
+Student developers and software teams commonly face challenges such as:
 
-1. **Multiple developers modifying the same codebase** without clear task boundaries or shared milestone visibility.
-2. **Conflicting code changes** caused by overlapping work and uncoordinated sprint priorities.
-3. **Difficulty tracking individual contributions** and seeing which tasks are pending, actively in progress, or shipped.
-4. **Poor task coordination** across team members with varying technical backgrounds and learning curves.
-5. **Lack of project progress visibility**—relying on static checklists or guesswork instead of real completion metrics and historical velocity.
-
----
+1. **Poor Task Coordination:** Team members may not have clear visibility into assigned tasks and responsibilities.
+2. **Limited Progress Tracking:** It can be difficult to understand how much of a project has actually been completed.
+3. **Contribution Visibility:** Tracking individual task completion and project activity can become complicated.
+4. **Skill Gaps:** Developers may not know which technical skills they need to improve for a particular role.
+5. **Unstructured Learning:** Developers often struggle to follow a practical learning path toward their career goals.
 
 ## 🚀 Our Solution
 
-MergeMind AI addresses these coordination and visibility gaps using implemented full-stack workflows backed by PostgreSQL and Google Gemini:
+MergeMind AI provides a centralized workspace to address these challenges.
 
-- **Real-Time Task & Contribution Tracking**: Persists roadmap and custom project tasks in Neon PostgreSQL (`roadmap_tasks`) with three explicit lifecycle states—`pending`, `in_progress`, and `completed`—plus UTC completion timestamps (`completed_at`).
-- **Live Project Progress & Velocity Analytics**: Computes actual completion percentages (`completed / total × 100`), status breakdowns, and daily/weekly/monthly completion trends directly from database records whenever tasks are created, started, completed, reopened, or deleted.
-- **AI Skill & Stack Alignment**: Uses Google Gemini (`google-genai`) to analyze a developer's current skills against a target role or job description, surfacing skill gaps, hiring signals, and tailored portfolio project ideas.
-- **Structured AI Learning Roadmaps + Instant Demo Mode**: Generates multi-week personalized roadmaps with topics, practical exercises, mini-projects, and learning resources—alongside a zero-latency **Demo Mode** (`Try Demo Roadmap`) for fast live demonstrations.
-- **Verified Role-Based Collaboration**: Supports **Developer / Job Seeker**, **Recruiter**, and **Admin** accounts with session-based authentication, 6-digit email OTP verification, recruiter approval workflows, and curated opportunity listings.
+- **Task Management:** Create tasks, update their status, and track project activity.
+- **Progress Analytics:** Visualize completed, pending, and in-progress tasks using interactive charts.
+- **AI Skill Analyzer:** Compare current skills with a target role or job description to identify skill gaps.
+- **Personalized Roadmaps:** Generate structured learning plans with weekly topics, practical exercises, and mini-projects.
+- **Role-Based Workspaces:** Provide separate workflows for developers, recruiters, and administrators.
+- **Portfolio Builder:** Showcase projects and demonstrate development progress.
 
 ---
 
 ## ✨ Key Features
 
-### Live Backend & Database Features
-- **Interactive Project Progress Analytics** ([ProgressAnalytics.jsx](frontend/src/components/ProgressAnalytics.jsx), `/api/analytics/progress`)
-  - **Project Progress Ring**: Animated circular SVG progress indicator and bar computing `completed / total × 100` with zero-division and empty-state safety.
-  - **Task Status Breakdown Doughnut**: Interactive SVG doughnut chart showing counts and percentages for **Completed**, **In Progress**, and **Pending** tasks.
-  - **Task Completion Over Time Line Chart**: Interactive SVG chart with **Daily (14d)**, **Weekly (8w)**, and **Monthly (6m)** views and hover tooltips derived strictly from real `completed_at` timestamps.
-  - **Project Task Tracker**: Create custom tasks (`POST /api/tasks`), change task status or reopen tasks (`PATCH /api/tasks/<task_id>`), filter by status, and delete tasks (`DELETE /api/tasks/<task_id>`). All dashboard, roadmap, and profile charts update automatically.
-- **User Authentication & Role Workspaces** (`/api/auth/*`)
-  - Registration, login, logout, and account deletion with PBKDF2 password hashing (`werkzeug.security`) and HTTP-only session cookies.
-  - 6-digit **Email OTP Verification** with expiration, attempt limits, and resend cooldowns via SMTP.
-  - Role-based navigation for **Job Seekers / Developers**, **Recruiters** (with owner verification requests and job posting), and **Admins** (pending recruiter approval panel).
-- **Profile Consistency & Activity Tracking** ([Profile.jsx](frontend/src/components/Profile.jsx), `/api/profile/*`)
-  - Tracks daily visits and task completions over the last 7 days with an interactive SVG growth chart and consistency score.
+### 1. Project Management and Progress Analytics
 
-### Live AI Features (Google Gemini)
-- **AI Skill & Gap Analyzer** (`/api/analyze`)
-  - Evaluates current skills, target role, and optional job descriptions to return structured JSON containing **skill gaps**, **hiring signals**, and **portfolio project ideas**.
-  - Includes request timeouts and automatic failover across configured Gemini fallback models (`gemini-3.5-flash-lite`, `gemini-3.5-flash`, `gemini-3.1-flash-lite`) if the primary model experiences high demand or timeouts.
-- **Personalized AI Learning Roadmaps** (`/api/roadmap`)
-  - Generates 1–12 week roadmaps tailored to daily study hours, experience level, and target role, complete with weekly topics, practical tasks, mini-projects, measurable outcomes, and documentation links.
-  - Syncs generated tasks directly to PostgreSQL (`/api/roadmap/progress/sync`) for persistent tracking.
+MergeMind AI provides an interactive dashboard for tracking project activity.
 
-### Frontend & Hackathon Demo Features
-- **Demo Roadmap Mode** (`Try Demo Roadmap` in [App.jsx](frontend/src/App.jsx))
-  - Instantly loads a predefined 5-phase **Full Stack Developer Roadmap** (`Programming Fundamentals`, `Frontend Development`, `Backend Development`, `Development Tools`, `Final Project`) with step-based timeline cards, local task toggling, a `DEMO MODE` badge, and a clear informational banner—without calling the AI API or modifying database progress.
-- **Portfolio Builder** ([App.jsx](frontend/src/App.jsx))
-  - Allows developers to add, showcase, and remove portfolio projects (persisted in browser `localStorage`) alongside AI-suggested project ideas.
-- **Opportunities Discovery** (`/api/jobs`)
-  - Combines live admin-approved recruiter job postings from PostgreSQL with 2 clearly labeled sample demo opportunities for immediate exploration.
+- Create, update, complete, reopen, and delete tasks.
+- Track three task states: `pending`, `in_progress`, and `completed`.
+- Calculate project completion percentages from actual task records.
+- View task status distribution through interactive charts.
+- Monitor daily, weekly, and monthly completion trends.
+- Store task information and completion timestamps in PostgreSQL.
+
+**Main component:** `frontend/src/components/ProgressAnalytics.jsx`
+
+**API:** `/api/analytics/progress`
+
+### 2. AI-Powered Skill Analyzer
+
+Uses Google Gemini AI to analyze a developer's skills against a target career role.
+
+- Enter current technical skills.
+- Select a target job role.
+- Optionally provide a job description.
+- Identify missing and recommended skills.
+- Discover hiring-related skill requirements.
+- Receive portfolio project suggestions.
+
+**API:** `POST /api/analyze`
+
+### 3. Personalized AI Learning Roadmaps
+
+Generate structured learning roadmaps based on individual goals.
+
+- Select a target career role.
+- Set experience level.
+- Choose daily study hours.
+- Generate roadmaps ranging from 1 to 12 weeks.
+- Receive weekly topics, practical exercises, and mini-projects.
+- Track roadmap progress through saved tasks.
+
+**API:** `POST /api/roadmap`
+
+### 4. Demo Roadmap Mode
+
+The platform includes an instant demo roadmap for demonstrations.
+
+- Loads a predefined Full Stack Developer roadmap.
+- Displays a five-phase learning timeline.
+- Supports local task toggling.
+- Displays a Demo Mode indicator.
+- Does not require an AI API request or modify database progress.
+
+### 5. Authentication and Role-Based Workspaces
+
+Supports different account types with separate workflows.
+
+- Developer / Job Seeker
+- Recruiter
+- Admin
+
+Authentication features include:
+
+- Registration and login.
+- Email verification using six-digit OTP.
+- Session-based authentication.
+- Password hashing.
+- Recruiter verification requests.
+- Admin approval workflows.
+
+### 6. Portfolio Builder
+
+Allows developers to showcase their work.
+
+- Add portfolio projects.
+- Display project information.
+- Remove projects.
+- Store portfolio data in browser `localStorage`.
+- Display AI-suggested project ideas.
+
+### 7. Opportunities Discovery
+
+Provides an opportunity discovery section for developers.
+
+- View recruiter job postings.
+- Display admin-approved opportunities.
+- Explore sample demonstration opportunities.
+- Allow verified recruiters to create job postings.
+
+### 8. Profile and Activity Tracking
+
+Provides an overview of developer activity.
+
+- Track daily visits.
+- Monitor task completion activity.
+- Display a seven-day activity chart.
+- Calculate a consistency score.
+
+**Main component:** `frontend/src/components/Profile.jsx`
 
 ---
 
 ## 🛠️ Technology Stack
 
-Verified directly from [package.json](frontend/package.json), [requirements.txt](backend/requirements.txt), and [app.py](backend/app.py):
-
 | Layer | Technologies |
 |---|---|
-| **Frontend** | React, Vite, Modern CSS (`style.css`, `Profile.css`), Lucide React (`lucide-react`), Custom Interactive SVG Charts & Logo Assets |
-| **Backend** | Python, Flask `3.1.0`, Flask-CORS `5.0.0`, Gunicorn, `python-dotenv` `1.0.1`, Werkzeug Security, `smtplib` (SMTP OTP), `requests` `2.32.3`, `PyMuPDF` `1.25.1` |
-| **Database** | Neon PostgreSQL via `psycopg[binary]` (`users`, `email_verifications`, `jobs`, `roadmap_tasks`, `profile_visits`) |
-| **AI Integration** | Google Gemini API (`google-genai` SDK with `GenerateContentConfig`, `HttpOptions` timeouts, and multi-model fallback) |
-| **Development Tools** | Git, GitHub, Vite Dev Server, VS Code (`.vscode/settings.json`), Render (Backend) & Vercel (Frontend) deployment configuration |
+| Frontend | React, Vite, JavaScript, CSS |
+| Backend | Python, Flask, Flask-CORS |
+| Database | Neon PostgreSQL |
+| AI Integration | Google Gemini API, `google-genai` |
+| Authentication | Flask Sessions, Werkzeug Security, Email OTP |
+| Data Visualization | Custom Interactive SVG Charts |
+| Email Services | SMTP |
+| Development Tools | Git, GitHub, VS Code |
+| Deployment | Render, Vercel |
 
 ---
 
 ## 🔄 Application Workflow
 
-1. **Landing & Onboarding**: New visitors land on the **MergeMind AI** overview page featuring the brand identity (*Code Together. Think Smarter.*), workflow overview, and **Get Started** / **Sign In** actions.
-2. **Account Registration & Email OTP**: Users sign up as a **Job Seeker / Developer** or **Recruiter**, verify their email with a 6-digit OTP sent via SMTP, and enter their authenticated workspace.
-3. **Dashboard & Real-Time Analytics**: On the **Dashboard**, users inspect overall completion %, task status breakdowns, and completion-over-time charts, and can create, start (`in_progress`), complete, reopen, or delete tasks directly in the **Project Task Tracker**.
-4. **AI Skill Analysis**: In **Skill Analyzer**, users enter their current skills, target role, and optional job description to receive AI-identified skill gaps, hiring signals, and project ideas.
-5. **Learning Roadmap & Demo Mode**: In **Learning Roadmap**, users can either generate a custom multi-week Gemini AI roadmap synced to PostgreSQL or click **Try Demo Roadmap** for an instant 5-phase timeline preview in `DEMO MODE`.
-6. **Portfolio, Opportunities & Profile**: Users showcase projects in **Portfolio Builder**, browse verified listings in **Opportunities**, manage postings/approvals in **Recruiter Hub** or **Admin Panel**, and monitor 7-day consistency in **My Profile**.
+1. **Landing Page:** Users explore the MergeMind AI platform and its features.
+2. **Registration:** Users register as developers/job seekers or recruiters.
+3. **Email Verification:** Users verify their email using an OTP.
+4. **Dashboard:** Users access their workspace and monitor project progress.
+5. **Task Management:** Users create, update, and track tasks.
+6. **AI Skill Analysis:** Users analyze their skills against a target career role.
+7. **Learning Roadmap:** Users generate personalized learning plans or explore Demo Roadmap Mode.
+8. **Portfolio and Opportunities:** Users showcase projects and explore opportunities.
+9. **Profile:** Users monitor their activity and consistency.
 
 ---
 
@@ -122,13 +205,22 @@ Verified directly from [package.json](frontend/package.json), [requirements.txt]
 
 ```mermaid
 flowchart TD
-    U[Developer / Recruiter / Admin] --> FE[React + Vite Frontend]
-    FE -->|REST API + Session Cookies| BE[Flask REST API]
-    BE -->|psycopg| DB[(Neon PostgreSQL)]
-    BE -->|google-genai SDK + Model Fallback| AI[Google Gemini API]
-    BE -->|SMTP STARTTLS| MAIL[Email OTP & Verification Alerts]
+    U[Developer / Recruiter / Admin]
+
+    U --> FE[React + Vite Frontend]
+
+    FE -->|REST API| BE[Flask Backend]
+
+    BE -->|Database Queries| DB[(Neon PostgreSQL)]
+
+    BE -->|AI Requests| AI[Google Gemini API]
+
+    BE -->|Email Verification| SMTP[SMTP Email Service]
+
     DB --> BE
     AI --> BE
+    SMTP --> BE
+
     BE --> FE
     FE --> U
 ```
@@ -138,26 +230,32 @@ flowchart TD
 ## 📁 Project Structure
 
 ```text
-CodeBridge_AI_Starter/
+MergeMind-AI/
+│
 ├── backend/
-│   ├── app.py                     # Flask REST API, auth, OTP, PostgreSQL, Gemini AI & analytics
-│   └── requirements.txt           # Python dependencies
+│   ├── app.py
+│   └── requirements.txt
+│
 ├── frontend/
 │   ├── public/
-│   │   └── mergemind-favicon.svg  # Custom MergeMind AI SVG favicon
+│   │   └── mergemind-favicon.svg
+│   │
 │   ├── src/
 │   │   ├── components/
-│   │   │   ├── LandingPage.jsx    # MergeMind AI landing page
-│   │   │   ├── MergeMindLogo.jsx  # Reusable SVG mark & wordmark
-│   │   │   ├── Profile.jsx        # User profile & 7-day consistency SVG chart
-│   │   │   └── ProgressAnalytics.jsx # Progress ring, doughnut, line chart & task tracker
-│   │   ├── App.jsx                # Root app shell, auth, dashboard, analyzer, roadmap & hubs
-│   │   ├── main.jsx               # React entry point
-│   │   ├── Profile.css            # Dark SaaS profile styles
-│   │   └── style.css              # MergeMind AI dark design system & responsive layout
-│   ├── index.html                 # App metadata & favicon
-│   ├── package.json               # Frontend dependencies & scripts
-│   └── vite.config.js             # Vite configuration
+│   │   │   ├── LandingPage.jsx
+│   │   │   ├── MergeMindLogo.jsx
+│   │   │   ├── Profile.jsx
+│   │   │   └── ProgressAnalytics.jsx
+│   │   │
+│   │   ├── App.jsx
+│   │   ├── main.jsx
+│   │   ├── Profile.css
+│   │   └── style.css
+│   │
+│   ├── index.html
+│   └── package.json
+│
+├── .gitignore
 └── README.md
 ```
 
@@ -167,40 +265,68 @@ CodeBridge_AI_Starter/
 
 | Category | Endpoints |
 |---|---|
-| **Health** | `GET /api/health` |
-| **Authentication** | `POST /api/auth/register`, `POST /api/auth/verify-email`, `POST /api/auth/resend-otp`, `POST /api/auth/login`, `GET /api/auth/me`, `POST /api/auth/logout`, `DELETE /api/auth/account` |
-| **AI Services** | `POST /api/analyze`, `POST /api/roadmap` |
-| **Tasks & Analytics** | `GET /api/analytics/progress`, `POST /api/tasks`, `PATCH /api/tasks/<task_id>`, `DELETE /api/tasks/<task_id>`, `GET /api/roadmap/progress`, `POST /api/roadmap/progress`, `POST /api/roadmap/progress/sync` |
-| **Profile Activity** | `POST /api/profile/visit`, `GET /api/profile/activity` |
-| **Opportunities & Admin** | `GET /api/jobs`, `POST /api/jobs/create`, `GET /api/jobs/recruiter`, `POST /api/recruiter/request-verification`, `GET /api/admin/recruiters/pending`, `POST /api/admin/recruiters/<user_id>/verify` |
+| Health | `GET /api/health` |
+| Authentication | `/api/auth/register`, `/api/auth/login`, `/api/auth/logout`, `/api/auth/me` |
+| Email Verification | `/api/auth/verify-email`, `/api/auth/resend-otp` |
+| Account | `DELETE /api/auth/account` |
+| AI Services | `POST /api/analyze`, `POST /api/roadmap` |
+| Analytics | `GET /api/analytics/progress` |
+| Tasks | `POST /api/tasks`, `PATCH /api/tasks/<task_id>`, `DELETE /api/tasks/<task_id>` |
+| Roadmap Progress | `/api/roadmap/progress`, `/api/roadmap/progress/sync` |
+| Profile | `/api/profile/visit`, `/api/profile/activity` |
+| Opportunities | `/api/jobs`, `/api/jobs/create`, `/api/jobs/recruiter` |
+| Recruiter Verification | `/api/recruiter/request-verification` |
+| Admin | `/api/admin/recruiters/pending`, `/api/admin/recruiters/<user_id>/verify` |
 
 ---
 
 ## 💻 Run Locally
 
 ### Prerequisites
-- Python **3.11+**
-- Node.js **20+**
-- PostgreSQL database URL (e.g., [Neon](https://neon.tech/))
-- Google Gemini API key ([Google AI Studio](https://aistudio.google.com/))
+
+Make sure you have installed:
+
+- Python 3.11 or later
+- Node.js 20 or later
+- npm
+- A PostgreSQL database (Neon recommended)
+- Google Gemini API key
 
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/AR-Adhav/CodeBridge-AI.git
-cd CodeBridge-AI
+git clone https://github.com/AR-Adhav/MergeMind-AI.git
+
+cd MergeMind-AI
 ```
 
-### 2. Configure & Start the Backend
+### 2. Configure the Backend
+
+Open a terminal:
 
 ```bash
 cd backend
+```
+
+Create a Python virtual environment:
+
+```bash
 python -m venv .venv
 ```
 
-Activate the virtual environment:
-- **Windows (PowerShell):** `.venv\Scripts\Activate.ps1`
-- **macOS / Linux:** `source .venv/bin/activate`
+Activate the environment.
+
+**Windows PowerShell:**
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+**macOS / Linux:**
+
+```bash
+source .venv/bin/activate
+```
 
 Install dependencies:
 
@@ -208,77 +334,128 @@ Install dependencies:
 pip install -r requirements.txt
 ```
 
-Create `backend/.env` with your credentials:
+### 3. Configure Environment Variables
+
+Create a `.env` file inside the `backend` folder.
 
 ```env
 FLASK_SECRET_KEY=your_secret_key
+
 DATABASE_URL=your_postgresql_connection_string
 
 GEMINI_API_KEY=your_gemini_api_key
-GEMINI_MODEL=gemini-3.8-flash
-# Optional comma-separated fallback models:
-# GEMINI_FALLBACK_MODELS=gemini-3.5-flash-lite,gemini-3.5-flash,gemini-3.1-flash-lite
+GEMINI_MODEL=your_supported_gemini_model
 
 FRONTEND_URL=http://localhost:5173
+
 SESSION_COOKIE_SECURE=False
 SESSION_COOKIE_SAMESITE=Lax
 
-# Optional SMTP settings for Email OTP & Recruiter Verification
+# Optional SMTP configuration
 SMTP_HOST=smtp.gmail.com
 SMTP_PORT=587
 SMTP_USER=your_email@example.com
 SMTP_PASS=your_app_password
 
-# Optional platform owner admin account
+# Optional platform owner account
 OWNER_EMAIL=owner@example.com
 OWNER_PASSWORD=your_admin_password
 ```
 
-Start the Flask API server:
+Replace the example values with your actual credentials. Use a Gemini model supported by your Google AI account and the application configuration.
+
+### 4. Start the Backend
+
+From the `backend` folder, run:
 
 ```bash
 python app.py
 ```
 
-Backend runs at `http://127.0.0.1:5000`.
+The backend should run at:
 
-### 3. Configure & Start the Frontend
+```text
+http://127.0.0.1:5000
+```
+
+### 5. Configure the Frontend
 
 Open a second terminal from the project root:
 
 ```bash
 cd frontend
+```
+
+Install frontend dependencies:
+
+```bash
 npm install
 ```
 
-Create `frontend/.env`:
+Create a `.env` file inside the `frontend` folder:
 
 ```env
 VITE_API_URL=http://localhost:5000
 ```
 
-Start the Vite dev server:
+### 6. Start the Frontend
 
 ```bash
 npm run dev
 ```
 
-Open the local URL displayed by Vite (typically `http://localhost:5173`).
+Open the local URL displayed in your terminal. The default Vite address is usually:
+
+```text
+http://localhost:5173
+```
 
 ---
 
-## 🔐 Security & Data Integrity
+## 🔐 Security and Data Management
 
-- Secrets (`FLASK_SECRET_KEY`, `DATABASE_URL`, `GEMINI_API_KEY`, SMTP credentials) are loaded strictly from environment variables and never hardcoded or exposed in API error responses.
-- Passwords and OTPs are hashed using `werkzeug.security`.
-- Session cookies use `HttpOnly` and configurable `SameSite` / `Secure` attributes.
-- CORS is explicitly restricted to configured frontend origins (`localhost` / `127.0.0.1` ports `5173`/`5174` and `FRONTEND_URL`), with credential support enabled.
+MergeMind AI includes security and data-handling measures such as:
+
+- Environment variables for application secrets and API credentials.
+- Password hashing using Werkzeug Security.
+- Session-based authentication with HTTP-only cookies.
+- Email OTP verification with expiration and resend controls.
+- Configurable session cookie security attributes.
+- Configured frontend origins for credential-enabled CORS.
+
+**Important:** Never commit your `.env` files, API keys, database credentials, or email passwords to GitHub.
+
+---
+
+## 🚀 Future Improvements
+
+Potential areas for future development include:
+
+- GitHub integration for repository and contribution tracking.
+- Team-based task assignment and collaboration.
+- Real-time project activity updates.
+- Advanced team performance analytics.
+- More AI-powered developer productivity tools.
+- Improved project and sprint management.
+
+---
+
+## 👨‍💻 Author
+
+**Ashutosh Adhav**
+
+B.Tech – Computer Science and Engineering (AI)
+
+GitHub: [@AR-Adhav](https://github.com/AR-Adhav)
 
 ---
 
 <div align="center">
 
-**MergeMind AI — Code Together. Think Smarter.**  
-Built by **Ashutosh Adhav** ([@AR-Adhav](https://github.com/AR-Adhav))
+### MergeMind AI
+
+**Code Together. Think Smarter.**
+
+Built to make developer collaboration and growth more organized, intelligent, and productive.
 
 </div>
