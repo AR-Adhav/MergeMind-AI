@@ -22,9 +22,9 @@ An AI-powered collaborative development, task analytics, and career engineering 
 > **Hackathon Demonstration Video**  
 > Watch the full walkthrough of **MergeMind AI**—including the redesigned dark AI SaaS workspace, live task analytics, AI skill analysis, and instant Demo Roadmap Mode:
 >
-> 🔗 **Demo Video:** [Watch MergeMind AI Demo Video](PASTE_GOOGLE_DRIVE_VIDEO_LINK_HERE)
+> 🔗 **Demo Video:** [Watch MergeMind AI Demo Video]([PASTE_GOOGLE_DRIVE_VIDEO_LINK_HERE](https://drive.google.com/file/d/1fsrXtQ6Z9Qvp1SVPwnKxJ3d3dzLl0GQp/view?usp=drive_link))
 >
-> *(Replace `PASTE_GOOGLE_DRIVE_VIDEO_LINK_HERE` above with your shareable Google Drive link before submission.)*
+
 
 ---
 
